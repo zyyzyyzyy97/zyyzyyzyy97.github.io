@@ -51,7 +51,7 @@ export const projects: Project[] = [
     year: '2026',
     badge: 'WEB',
     color: '#1a6fd4',
-    link: '/notes/fluid-mechanics',
+    link: '/notes/',
     linkText: '浏览笔记'
   },
   {

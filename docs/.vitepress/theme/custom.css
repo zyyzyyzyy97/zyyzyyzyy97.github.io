@@ -449,3 +449,60 @@ a.project-card:hover .pc-title { color: var(--pc-accent); }
   .project-grid { grid-template-columns: 1fr; }
   .section-head { flex-direction: column; align-items: flex-start; }
 }
+
+/* 笔记阅读区 · 米色纸面与深蓝导航 */
+html:not(.dark):has(.VPDoc.has-sidebar) .Layout:has(.VPSidebar a[href="/notes/"]) {
+  --vp-c-bg: #f7f4ec;
+  --vp-sidebar-bg-color:#f7f4ec;
+  --vp-c-bg-alt:#efece4;
+  --vp-c-text-1:#242e40;
+  --vp-c-brand-1:#1f609e;
+  background:var(--vp-c-bg);
+}
+@media(min-width:960px){
+html:not(.dark) .Layout:has(.VPSidebar a[href="/notes/"]) .VPNavBar {
+  --vp-nav-bg-color:#203c60;
+  --vp-c-bg:#203c60;
+  --vp-c-text-1:#fff;
+  --vp-c-text-2:#edf4ff;
+  --vp-c-brand-1:#a8dcff;
+  background:#203c60;
+}
+.Layout:has(.VPSidebar a[href="/notes/"]) .VPNavBar .title {background:transparent}
+.Layout:has(.VPSidebar a[href="/notes/"]) .VPNavBar .VPNavBarTitle a {color:white}
+}
+.Layout:has(.VPSidebar a[href="/notes/"]) .vp-doc p {line-height:1.98}
+.course-meta {font-size:13px;color:var(--vp-c-text-2);margin:18px 0 24px}
+.vp-doc .course-meta + .info {padding:0 20px 12px;border:1px solid var(--vp-c-divider);background:rgba(255,255,255,.18)}
+.vp-doc .course-meta + .info .custom-block-title {margin:0 -20px 12px;padding:10px 20px;background:var(--vp-c-default-soft)}
+.vp-doc mjx-container {overflow-x:auto;overflow-y:hidden;padding:.4em 0}
+.vp-doc .zpc {margin:12px 0 24px}
+.zpc button,.zpc label{display:inline-block;border:1px solid #8998a080;border-radius:5px;padding:.38em .85em;margin:.25em .4em .25em 0;cursor:pointer;color:inherit;background:transparent;font:inherit}
+.zpc button:hover,.zpc label:has(:checked){background:#386cb22a;border-color:#5383ba}
+.zpc input{accent-color:#2462ae}
+.zpc label input{margin-right:.45em}
+.zpc output{display:block;font-weight:bold}
+.zpc input[type=text]{max-width:100%;background:transparent;border:0;border-bottom:1px solid;color:inherit;padding:.4em}
+.zpc svg{width:100%;max-width:600px}
+.zpc button:disabled{opacity:.55}
+html:not(.dark) .Layout:has(.VPSidebar a[href="/notes/"]) .VPNavBar {
+  background:#203c60!important;
+  --vp-nav-bg-color:#203c60;
+  --vp-c-bg:#203c60;
+  --vp-c-bg-alt:#142e4c;
+  --vp-c-text-1:#fff;
+  --vp-c-text-2:#edf4ff;
+  --vp-c-text-3:#d2dfef;
+}
+.Layout:has(.VPSidebar a[href="/notes/"]) .VPNavBar .DocSearch-Button {background:#152e4b;color:white}
+.Layout:has(.VPSidebar a[href="/notes/"]) .VPDocAsideOutline .outline-link {white-space:normal;line-height:1.55;padding:5px 0}
+.vp-doc .course-meta ~ p a[href^="#s"] {white-space:nowrap}
+
+.paper-options,.zpc:has(input[type=radio]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0}
+.vp-doc .paper-options label,.vp-doc .zpc label{padding:12px 16px;cursor:pointer;border:1px solid var(--vp-c-divider);border-radius:7px;line-height:1.6;margin:0}
+.paper-options p{display:contents}.paper-options label{display:flex;align-items:center}.paper-options b{margin:0 10px;color:var(--vp-c-brand-1)}
+.paper-options label:has(:checked),.paper-options label:hover{background:var(--vp-c-brand-soft);border-color:var(--vp-c-brand-1)}
+.paper-options input{accent-color:var(--vp-c-brand-1)}
+.paper-answer{display:block;width:100%;resize:vertical;padding:12px;border:1px solid var(--vp-c-divider);border-radius:6px;background:var(--vp-c-bg-soft);color:inherit;font:inherit}
+.vp-doc .paper-file{display:inline-block;padding:10px 16px;background:#204166;color:white;border-radius:6px;text-decoration:none;font-size:14px}
+@media(max-width:640px){.paper-options,.zpc:has(input[type=radio]){grid-template-columns:1fr}}

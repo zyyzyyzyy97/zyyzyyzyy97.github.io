@@ -10,8 +10,8 @@ hero:
       text: 看看我的项目
       link: /projects
     - theme: alt
-      text: 开始阅读
-      link: /notes/fluid-mechanics
+      text: 浏览课程笔记
+      link: /notes/
     - theme: alt
       text: 我的 GitHub
       link: https://github.com/zyyzyyzyy97
@@ -21,8 +21,8 @@ features:
     details: 小鲸鱼桌宠（开源）、音色工作台、学习监督插件——从想法到能跑，都在这里。
     link: /projects
   - title: 课程笔记
-    details: 按章节整理的复习提纲、公式速查与题型清单。
-    link: /notes/fluid-mechanics
+    details: 物理竞赛讲义、历年试题和专业基础课外部笔记。
+    link: /notes/
   - title: 关于我
     details: 正在学的东西、正在折腾的事与联系方式。
     link: /about
