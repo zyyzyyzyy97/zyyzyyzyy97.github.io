@@ -14,7 +14,7 @@ import Test from './Test.vue'
 
 ::: info 课程信息
 - **教材**　Halliday、Resnick、Krane《Physics》，第 39–44 章，印刷页 883–1013。
-- **练习**　每章有一个互动演示、三道原创选择题。正文例题按章末题型改编，另有 18 道教材原题中译与分步解析。页末有[速查表与错题重练](#review)。
+- **练习**　每章有一个互动演示、三道原创选择题。正文例题按章末题型改编，另有 18 道教材英文原题、关键词提示、中文翻译与分步解析。页末有[速查表与错题重练](#review)。
 :::
 
 [直接选教材课后题 →](#exercises)
@@ -31,7 +31,7 @@ import Test from './Test.vue'
 
 **先练一道**　打开 [第 39 章第 30 题](#e39-30)，把已知量和要求的量各写一行。先试着写出第一个等式，再展开解析。遇到卡住的地方，只看下一步，然后自己继续算。
 
-以下均选自本书各章末尾的 **Exercises** 栏，按原题号和印刷页码定位。题干译为中文，解析为本页编写。计算中保留中间位数，最后再取近似值。
+以下均选自本书各章末尾的 **Exercises** 栏，按原题号和印刷页码定位。英文原题中，<mark class="hrk-key">高亮短语</mark>提示题型、已知条件或所求量。先读英文，试着写出第一行等式，再对照选公式线索和中文翻译。解析为本页编写。计算中保留中间位数，最后再取近似值。
 
 | 章 | 第一题 | 第二题 | 第三题 |
 |---|---|---|---|
@@ -77,6 +77,13 @@ Light Waves · pp. 883–911　｜　回书练习 pp. 906–908
 
 #### 第 30 题 · 从空气进入玻璃 {#e39-30}
 
+<div class="hrk-question" lang="en">
+<span>EXERCISE 39-30</span>
+The wavelength of yellow sodium light <mark>in air</mark> is 589 nm. (a) What is its <mark>frequency</mark>? (b) What is its <mark>wavelength in glass</mark> whose <mark>index of refraction</mark> is 1.53? (c) From the results of (a) and (b), find its speed in this glass.
+</div>
+
+**选公式线索**　**in air** 指给的是空气中的波长。**frequency** 是频率，先用 $\nu\approx c/\lambda_{\rm air}$。**index of refraction** 是折射率 $n$，进玻璃后频率不变，用 $\lambda_g\approx\lambda_{\rm air}/n$。
+
 **p. 907 · 题目翻译**　钠黄光在空气中的波长为 589 nm。(a) 它的频率是多少？(b) 在折射率为 1.53 的玻璃中，波长是多少？(c) 用前两问的结果求它在玻璃中的速度。
 
 ::: details 展开解答 · 先找跨过界面仍然不变的量
@@ -109,6 +116,13 @@ $$
 
 #### 第 33 题 · 哪个方向能全反射？ {#e39-33}
 
+<div class="hrk-question" lang="en">
+<span>EXERCISE 39-33</span>
+Two materials, A and B, have indices of refraction of 1.667 and 1.586, <mark>respectively</mark>. (a) Find the <mark>critical angle</mark> for <mark>total internal reflection</mark> at an interface between the two materials. (b) In which <mark>direction</mark> must an incident ray be propagating if it is to be totally reflected?
+</div>
+
+**选公式线索**　**respectively** 表示按顺序一一对应。**total internal reflection** 是全反射，先判断传播方向必须从高折射率到低折射率。**critical angle** 是临界角，令折射角为 $90^\circ$。
+
 **p. 907 · 题目翻译**　材料 A 和 B 的折射率分别为 1.667 和 1.586。(a) 求两种材料界面上发生全反射的临界角。(b) 要使入射光发生全反射，光必须沿哪个方向传播？
 
 ::: details 展开解答 · 先答方向，再算角度
@@ -130,6 +144,13 @@ $$
 :::
 
 #### 第 35 题 · 水下光源照亮多大的圆？ {#e39-35}
+
+<div class="hrk-question" lang="en">
+<span>EXERCISE 39-35</span>
+A <mark>point source</mark> of light is 82.0 cm <mark>below the surface</mark> of a body of water. Find the <mark>diameter</mark> of the <mark>largest circle</mark> at the surface through which light can emerge from the water.
+</div>
+
+**选公式线索**　**below the surface** 给出水深 $h$。**largest circle** 提示用临界角找边缘，$r=h\tan\theta_c$。**diameter** 问直径，还要把半径乘 2。
 
 **p. 907 · 题目翻译**　点光源位于水面下 82.0 cm 处。光能从水中射出的最大圆形区域位于水面上，求这个圆的直径。
 
@@ -194,6 +215,13 @@ Mirrors and Lenses · pp. 913–939　｜　回书填表 pp. 934–936，尤其�
 
 #### 第 13 题 · 剃须镜 · 从放大倍数反推物距 {#e40-13}
 
+<div class="hrk-question" lang="en">
+<span>EXERCISE 40-13</span>
+A <mark>concave</mark> shaving mirror has a <mark>radius of curvature</mark> of 35 cm. It is positioned so that the image of a man’s face is <mark>2.7 times the size</mark> of his face. <mark>How far</mark> is the mirror from the man’s face?
+</div>
+
+**选公式线索**　**concave** 是凹面，**radius of curvature** 是曲率半径，先算 $f=R/2$。**times the size** 给的是放大率的绝对值，配合 $m=-i/o$ 求物距。留意是否另有 upright（正立）或 inverted（倒立）。
+
 **p. 934 · 题目翻译**　一面凹面剃须镜的曲率半径为 35 cm。调整镜子的位置，使脸的像是脸的 2.7 倍。镜子离脸多远？
 
 ::: details 展开解答 · 为什么同一个倍数会对应两个距离？
@@ -220,6 +248,13 @@ $$
 :::
 
 #### 第 21 题 · 发散透镜的像画在哪一侧？ {#e40-21}
+
+<div class="hrk-question" lang="en">
+<span>EXERCISE 40-21</span>
+An object is 20 cm to the left of a <mark>thin diverging lens</mark> having a <mark>focal length of −30 cm</mark>. <mark>Where is the image formed</mark>? Obtain the image position <mark>both</mark> by calculation and also from a <mark>ray diagram</mark>.
+</div>
+
+**选公式线索**　**diverging lens** 是发散透镜，焦距取负。**Where is the image formed** 问像距，用 $1/i=1/f-1/o$。**both** 提醒有两项要求，算完还要画 **ray diagram**（光路图）。
 
 **p. 935 · 题目翻译**　一个物体位于薄发散透镜左边 20 cm 处，透镜焦距为 −30 cm。像在哪里？分别用计算和光路图确定像的位置。
 
@@ -249,6 +284,13 @@ $$
 :::
 
 #### 第 24 题 · 平凸透镜，物体刚好在焦点 {#e40-24}
+
+<div class="hrk-question" lang="en">
+<span>EXERCISE 40-24</span>
+A lens is made of glass having an <mark>index of refraction</mark> of 1.5. One side of the lens is <mark>flat</mark> and the other <mark>convex</mark> with a radius of curvature of 20 cm. (a) Find the <mark>focal length</mark> of this lens. (b) If an object is placed 40 cm to the left of this lens, <mark>where will the image be located</mark>?
+</div>
+
+**选公式线索**　**flat** 表示平面，制镜公式里该面的 $1/r=0$。**convex** 是凸面。先由折射率和两面曲率求 **focal length**（焦距），再用薄透镜公式求像距。
 
 **p. 935 · 题目翻译**　玻璃透镜折射率为 1.5，一面是平面，另一面是曲率半径为 20 cm 的凸面。(a) 求焦距。(b) 若物体位于透镜左边 40 cm 处，像在哪里？
 
@@ -319,6 +361,13 @@ Interference · pp. 941–961　｜　回书练习 pp. 958–961
 
 #### 第 12 题 · 双缝后加一片透镜 {#e41-12}
 
+<div class="hrk-question" lang="en">
+<span>EXERCISE 41-12</span>
+Sodium light (λ = 589 nm) falls on a <mark>double slit</mark> of separation d = 0.180 mm. A thin lens (f = 1.13 m) is placed near the slit as in Fig. 41-6. What is the <mark>linear fringe separation</mark> on a screen placed in the <mark>focal plane</mark> of the lens?
+</div>
+
+**选公式线索**　**double slit** 是双缝。第一处 separation 指缝距 $d$，**linear fringe separation** 问屏上相邻条纹的距离。**focal plane** 表示屏在焦平面，小角下用 $\Delta y\approx f\lambda/d$。
+
 **p. 958 · 题目翻译**　波长 589 nm 的钠光照射间距 0.180 mm 的双缝。在双缝附近放一片焦距 1.13 m 的薄透镜，如图 41-6。屏幕放在透镜的焦平面上，求相邻条纹的线间距。
 
 ::: details 展开解答 · 题里没有给屏距，怎么办？
@@ -346,6 +395,13 @@ $$
 
 #### 第 21 题 · 玻璃增透膜的最小厚度 {#e41-21}
 
+<div class="hrk-question" lang="en">
+<span>EXERCISE 41-21</span>
+We wish to <mark>coat</mark> a flat slab of glass (n = 1.50) with a transparent material (n = 1.25) so that light of wavelength 620 nm (<mark>in vacuum</mark>) <mark>incident normally</mark> is <mark>not reflected</mark>. What <mark>minimum thickness</mark> could the coating have?
+</div>
+
+**选公式线索**　**coat** 提示薄膜干涉。**in vacuum** 给真空波长，**incident normally** 表示垂直入射，用光程差 $2nt$。**not reflected** 找反射相消，先数翻相次数。**minimum thickness** 取最小正厚度。
+
 **p. 959 · 题目翻译**　要在折射率为 1.50 的平玻璃板上涂一层折射率为 1.25 的透明材料，使真空波长 620 nm 的光垂直入射时不被反射。涂层最薄应为多少？
 
 ::: details 展开解答 · 先数两束光各自翻相几次
@@ -370,6 +426,13 @@ $$
 :::
 
 #### 第 34 题 · 用牛顿环直径测折射率 {#e41-34}
+
+<div class="hrk-question" lang="en">
+<span>EXERCISE 41-34</span>
+The <mark>diameter</mark> of the <mark>tenth bright ring</mark> in a <mark>Newton’s rings</mark> apparatus changes from 1.42 to 1.27 cm as a <mark>liquid is introduced</mark> between the lens and the plate. Find the index of refraction of the liquid.
+</div>
+
+**选公式线索**　**Newton’s rings** 是牛顿环。注液前后比较的都是 **tenth bright ring**（第十个亮环），同一级可用 $n_1D_1^2=n_2D_2^2$。**diameter** 给直径，取比时不用先除以 2。
 
 **p. 960 · 题目翻译**　牛顿环装置中，第十个亮环的直径原为 1.42 cm。在透镜和玻璃板间注入液体后，直径变为 1.27 cm。求液体的折射率。
 
@@ -428,6 +491,13 @@ Diffraction · pp. 963–980　｜　回书练习 pp. 977–979
 
 #### 第 3 题 · 用第二条暗纹反求缝宽 {#e42-3}
 
+<div class="hrk-question" lang="en">
+<span>EXERCISE 42-3</span>
+Monochromatic light of wavelength 441 nm falls on a <mark>narrow slit</mark>. On a screen 2.16 m away, the distance between the <mark>second minimum</mark> and the <mark>central maximum</mark> is 1.62 cm. (a) Calculate the <mark>angle of diffraction</mark> θ of the second minimum. (b) Find the <mark>width of the slit</mark>.
+</div>
+
+**选公式线索**　**narrow slit** 只有一条窄缝。**second minimum** 是第二条暗纹，取 $m=2$。从 **central maximum**（中央亮纹中心）量出的距离直接作 $y$，先用 $\tan\theta=y/L$，再用 $a\sin\theta=2\lambda$。
+
 **p. 977 · 题目翻译**　波长 441 nm 的单色光照到一条窄缝上。屏离狭缝 2.16 m，第二个极小与中央极大中心相距 1.62 cm。(a) 求第二个极小的衍射角。(b) 求狭缝宽度。
 
 ::: details 展开解答 · 同一道题为什么既用 tan 又用 sin？
@@ -456,6 +526,13 @@ $$
 :::
 
 #### 第 15 题 · 多远还能分清两盏车灯？ {#e42-15}
+
+<div class="hrk-question" lang="en">
+<span>EXERCISE 42-15</span>
+The two headlights of an approaching automobile are 1.42 m apart. At what (a) <mark>angular separation</mark> and (b) <mark>maximum distance</mark> will the eye <mark>resolve</mark> them? Assume a <mark>pupil diameter</mark> of 5.00 mm and a wavelength of 562 nm. Also assume that <mark>diffraction effects alone</mark> limit the resolution.
+</div>
+
+**选公式线索**　**resolve** 是分辨出两个点。**pupil diameter** 给圆形瞳孔直径，且只考虑衍射，用瑞利判据 $\theta_{\min}\approx1.22\lambda/D$。**maximum distance** 对应刚好能分开的最小张角。
 
 **p. 977 · 题目翻译**　一辆迎面驶来的汽车，两盏前灯相距 1.42 m。人眼刚好能分辨两灯时，(a) 它们的角间距是多少？(b) 最大观察距离是多少？设瞳孔直径为 5.00 mm，波长为 562 nm，分辨率仅受衍射限制。
 
@@ -486,6 +563,13 @@ $$
 :::
 
 #### 第 26 题 · 怎样让第四条亮纹消失？ {#e42-26}
+
+<div class="hrk-question" lang="en">
+<span>EXERCISE 42-26</span>
+(a) Design a <mark>double-slit system</mark> in which the <mark>fourth fringe</mark>, <mark>not counting the central maximum</mark>, is <mark>missing</mark>. (b) What other fringes, if any, are also missing?
+</div>
+
+**选公式线索**　**not counting** 表示不计中央亮纹，所以 **fourth fringe** 取 $m=4$。**missing** 指缺级，让双缝亮纹和单缝暗纹出现在同一方向，联立 $d\sin\theta=4\lambda$ 与 $a\sin\theta=k\lambda$。
 
 **p. 978 · 题目翻译**　(a) 设计一个双缝系统，使第四条干涉亮纹缺失，计数时不包括中央亮纹。(b) 还有哪些条纹也会缺失？
 
@@ -551,6 +635,13 @@ N 条等强窄缝在主峰处振幅为单缝的 N 倍，强度为 N² 倍。相�
 
 #### 第 1 题 · 找全所有主极大方向 {#e43-1}
 
+<div class="hrk-question" lang="en">
+<span>EXERCISE 43-1</span>
+A diffraction grating 21.5 mm wide has <mark>6140 rulings</mark>. (a) Calculate the <mark>distance d between adjacent rulings</mark>. (b) At what angles will <mark>maximum-intensity beams</mark> occur if the incident radiation has a wavelength of 589 nm?
+</div>
+
+**选公式线索**　**rulings** 指刻线，这里给的是总条数 $N$。**adjacent** 指相邻，先用总宽度除以 $N$ 求间距。**maximum-intensity beams** 问主极大，按正入射用 $d\sin\theta=m\lambda$，注意列全两侧。
+
 **p. 996 · 题目翻译**　一块宽 21.5 mm 的衍射光栅有 6140 条刻线。(a) 求相邻刻线的距离 $d$。(b) 若入射光波长为 589 nm，在哪些角度会出现强度极大的光束？
 
 ::: details 展开解答 · 先确定最高级，再逐级算角度
@@ -587,6 +678,13 @@ $$
 
 #### 第 16 题 · 最小波长差与最高级次 {#e43-16}
 
+<div class="hrk-question" lang="en">
+<span>EXERCISE 43-16</span>
+A grating has <mark>620 rulings/mm</mark> and is 5.05 mm wide. (a) What is the <mark>smallest wavelength interval</mark> that can be <mark>resolved</mark> in the <mark>third order</mark> at λ = 481 nm? (b) How many <mark>higher orders</mark> can be seen?
+</div>
+
+**选公式线索**　**rulings/mm** 是每毫米刻线数。乘宽度得到总条数 $N$，取倒数得到间距 $d$。求最小波长差用 $\Delta\lambda_{\min}=\lambda/(3N)$。**higher orders** 只数超过第三级的级次，用 $m\le d/\lambda$ 判断。
+
 **p. 996 · 题目翻译**　一块光栅每毫米有 620 条刻线，宽 5.05 mm。(a) 在波长 481 nm 附近观察第三级光谱时，能分辨的最小波长间隔是多少？(b) 还能看到多少个更高的级次？
 
 ::: details 展开解答 · 先分清总条数 N 和刻线间距 d
@@ -617,6 +715,13 @@ $$
 :::
 
 #### 第 24 题 · X 射线测晶面间距 {#e43-24}
+
+<div class="hrk-question" lang="en">
+<span>EXERCISE 43-24</span>
+X rays of wavelength 0.122 nm are found to reflect in the <mark>second order</mark> from the face of a lithium fluoride crystal at a <mark>Bragg angle</mark> of 28.1°. Calculate the <mark>spacing between adjacent crystal planes</mark>.
+</div>
+
+**选公式线索**　**Bragg angle** 是光与晶面的夹角，直接代入 $2d\sin\theta=m\lambda$。**second order** 取 $m=2$，**spacing** 问晶面间距 $d$。
 
 **p. 997 · 题目翻译**　波长 0.122 nm 的 X 射线在氟化锂晶体的晶面上出现二级反射，布拉格角为 28.1°。求相邻晶面的间距。
 
@@ -675,6 +780,13 @@ Polarization · pp. 999–1013　｜　回书练习 pp. 1012–1013
 
 #### 第 4 题 · 已知透射比例，反求两片夹角 {#e44-4}
 
+<div class="hrk-question" lang="en">
+<span>EXERCISE 44-4</span>
+<mark>Unpolarized light</mark> falls on <mark>two polarizing sheets</mark> placed one on top of the other. What must be the <mark>angle between the characteristic directions</mark> of the sheets if the intensity of the transmitted light is <mark>one-third the intensity of the incident beam</mark>? Assume that each polarizing sheet is ideal—that is, that it reduces the intensity of unpolarized light by exactly 50%.
+</div>
+
+**选公式线索**　**Unpolarized light** 是自然光，第一片后减半。**angle between** 问两片透光轴夹角。**one-third** 指原入射光强的三分之一，列式 $\tfrac12\cos^2\theta=\tfrac13$。
+
 **p. 1012 · 题目翻译**　自然光照到叠放的两片偏振片上。要使透射光强为入射光强的三分之一，两片的透光轴应成多大夹角？假定两片都很理想，每片单独使用时都能让自然光强度恰好减半。
 
 ::: details 展开解答 · 先写出每一片后面的光强
@@ -696,6 +808,13 @@ $$
 :::
 
 #### 第 8 题 · 入射光已经是线偏振光 {#e44-8}
+
+<div class="hrk-question" lang="en">
+<span>EXERCISE 44-8</span>
+A beam of light is <mark>linearly polarized in the vertical direction</mark>. The beam falls at <mark>normal incidence</mark> on a polarizing sheet with its polarizing direction at <mark>58.8° to the vertical</mark>. The transmitted beam falls, also at normal incidence, on a second polarizing sheet with its polarizing direction <mark>horizontal</mark>. The intensity of the original beam is 43.3 W/m². Find the intensity of the beam transmitted by the second sheet.
+</div>
+
+**选公式线索**　**linearly polarized** 表示已是线偏振光，第一片直接乘 $\cos^2\theta$。**normal incidence** 只描述传播方向。第一片的角从竖直量，第二片 **horizontal**（水平），所以第二次用两轴的夹角 $90^\circ-58.8^\circ$。
 
 **p. 1012 · 题目翻译**　一束竖直方向的线偏振光垂直射向第一片偏振片，其透光轴与竖直方向成 58.8°。透射光又垂直射向第二片，第二片的透光轴水平。原光强为 43.3 W/m²，求通过第二片后的光强。
 
@@ -720,6 +839,13 @@ $$
 :::
 
 #### 第 10 题 · 从水射向玻璃的偏振角 {#e44-10}
+
+<div class="hrk-question" lang="en">
+<span>EXERCISE 44-10</span>
+Light <mark>traveling in water</mark> of index of refraction 1.33 is <mark>incident on a plate of glass</mark> of index of refraction 1.53. At what <mark>angle of incidence</mark> is the <mark>reflected light completely linearly polarized</mark>?
+</div>
+
+**选公式线索**　**reflected light completely linearly polarized** 提示布儒斯特角。**traveling in water** 说明先在水中传播，**incident on** 后面接玻璃，故 $\tan\theta_B=n_{\rm glass}/n_{\rm water}$。
 
 **p. 1012 · 题目翻译**　光在折射率为 1.33 的水中传播，射向折射率为 1.53 的玻璃板。入射角多大时，反射光完全线偏振？
 
@@ -785,3 +911,35 @@ $$
 <Test :n="0" />
 
 [回到开头 ↑](#start)
+
+<style scoped>
+.hrk-question {
+  font-size: 1.03rem;
+  line-height: 1.85;
+  padding: 14px 18px 17px;
+  border-radius: 12px;
+  background: var(--vp-c-bg-soft);
+  margin: 16px 0;
+}
+.hrk-question span {
+  display: block;
+  color: var(--vp-c-brand-1);
+  font-size: .76rem;
+  font-weight: 700;
+  letter-spacing: .09em;
+  margin-bottom: 6px;
+}
+.hrk-question mark, .hrk-key {
+  background: #ffecab;
+  color: #553300;
+  font-weight: 600;
+  padding: 1px 2px;
+  border-radius: 3px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+.dark .hrk-question mark, .dark .hrk-key {
+  background: #5b451d;
+  color: #ffe39a;
+}
+</style>
