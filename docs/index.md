@@ -21,7 +21,7 @@ features:
     details: 小鲸鱼桌宠（开源）、音色工作台、学习监督插件——从想法到能跑，都在这里。
     link: /projects
   - title: 课程笔记
-    details: 物理竞赛讲义、历年试题和专业基础课外部笔记。
+    details: 普通物理二光学、物理竞赛讲义、历年试题和专业基础课外部笔记。
     link: /notes/
   - title: 关于我
     details: 正在学的东西、正在折腾的事与联系方式。

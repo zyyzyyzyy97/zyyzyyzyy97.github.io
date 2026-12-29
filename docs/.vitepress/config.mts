@@ -30,6 +30,7 @@ export default defineConfig({
       '/notes/': [
         { text: '课程笔记', link: '/notes/' },
         { text: '物理', collapsed: false, items: [
+          { text: '普通物理二 · 光学', link: '/notes/physics/optics' },
           { text: '浙江省大学生物理竞赛', link: '/notes/physics/competition' },
           { text: '理论赛历年卷', link: '/notes/physics/papers' },
           { text: '大学物理实验 · 历年资料', link: '/notes/physics/lab' },
