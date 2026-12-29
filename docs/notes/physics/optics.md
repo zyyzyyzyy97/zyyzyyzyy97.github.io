@@ -17,7 +17,7 @@ import Test from './Test.vue'
 - **练习**　每章有一个互动演示、三道原创选择题。正文例题按章末题型改编，另有 18 道教材英文原题、关键词提示、中文翻译与分步解析。页末有[速查表与错题重练](#review)。
 :::
 
-[直接选教材课后题 →](#exercises)
+[公式与 18 道题对照](#formulas)　[直接选教材课后题 →](#exercises)
 
 第一次学，先把光想成三样东西。**光线**告诉你光往哪走、像在哪；**波峰和波谷**相遇决定哪里亮；**电场振动方向**决定光能不能穿过偏振片。
 
@@ -41,6 +41,66 @@ import Test from './Test.vue'
 | 42 | [3 缝宽](#e42-3) | [15 车灯](#e42-15) | [26 缺级](#e42-26) |
 | 43 | [1 主极大](#e43-1) | [16 分辨率](#e43-16) | [24 晶面](#e43-24) |
 | 44 | [4 夹角](#e44-4) | [8 光强](#e44-8) | [10 偏振角](#e44-10) |
+
+## 公式与教材题对照 {#formulas}
+
+先看英文线索，试着写出第一行等式，再对照公式。点击题号可读英文原题、翻译和完整解法。**公式里的字母跟着题型变**，例如成像题的 $m$ 表示放大率，干涉题的 $m$ 表示级次。
+
+<div class="formula-controls"><label class="formula-toggle"><input type="checkbox"> 遮住公式，自己选一次</label></div>
+
+<div class="formula-map">
+
+**39　光波**　先看光从哪里射向哪里。
+
+| 原题与英文线索 | 先写哪条公式 |
+|---|---|
+| [39-30　波长](#e39-30)<br>frequency · in glass | $\nu\approx c/\lambda_{\rm air}$，$\lambda_g\approx\lambda_{\rm air}/n$。入玻璃时频率不变，速度用 $v=\nu\lambda_g$。 |
+| [39-33　全反射](#e39-33)<br>critical angle | $\sin\theta_c=n_2/n_1$。先确认 $n_1>n_2$，角从法线量。 |
+| [39-35　出射圆](#e39-35)<br>largest circle · diameter | $D=2h\tan\theta_c$。先算水到空气的临界角，水深 $h$ 是邻边。 |
+
+**40　镜与透镜**　先定焦距的符号，再代物距 $o$，求像距 $i$。
+
+| 原题与英文线索 | 先写哪条公式 |
+|---|---|
+| [40-13　剃须镜](#e40-13)<br>concave · times the size | $f=R/2$，$m=-i/o$。用 $i=-mo$ 代回成像式，得 $o=f(1-1/m)$。正立时 $m>0$。 |
+| [40-21　发散透镜](#e40-21)<br>diverging lens | $1/i=1/f-1/o$。焦距取负，算完记得取倒数。若 $i<0$，画反向延长线找虚像。 |
+| [40-24　平凸透镜](#e40-24)<br>flat · convex | $1/f=(n-1)/R$。空气中平凸薄透镜的平面曲率为零，$R$ 取凸面半径大小。若 $o=f$，像在无穷远。 |
+
+**41　干涉**　先分清条纹间距、膜厚和环直径。
+
+| 原题与英文线索 | 先写哪条公式 |
+|---|---|
+| [41-12　双缝](#e41-12)<br>fringe separation · focal plane | $\Delta y\approx f\lambda/d$。屏在焦平面，用焦距 $f$。$d$ 是两缝中心距。 |
+| [41-21　增透膜](#e41-21)<br>not reflected · minimum thickness | $2nt=\lambda_0/2$。本题正入射，两束反射光都翻相，所以最薄时 $t=\lambda_0/(4n)$。 |
+| [41-34　牛顿环](#e41-34)<br>tenth bright ring · diameter | $n_1D_1^2=n_2D_2^2$。同装置、同波长、同级亮环，翻相条件不变。直径比要平方。 |
+
+**42　衍射**　找单缝暗纹、分辨两个点、判断缺级各用不同条件。
+
+| 原题与英文线索 | 先写哪条公式 |
+|---|---|
+| [42-3　单缝宽度](#e42-3)<br>second minimum | $\tan\theta=y/L$，再写 $a\sin\theta=2\lambda$。第二暗纹取 2，$y$ 从中心量。 |
+| [42-15　分辨车灯](#e42-15)<br>resolve · pupil diameter | $\theta_{\min}\approx1.22\lambda/D$，$L_{\max}\approx s/\theta_{\min}$。$D$ 是瞳孔直径，$s$ 是灯距，角用弧度。 |
+| [42-26　缺级](#e42-26)<br>fourth fringe · missing | $d\sin\theta=4\lambda$，$a\sin\theta=\lambda$。让第四亮纹遇到第一暗纹，两式相除得 $d/a=4$。 |
+
+**43　光栅与光谱**　每毫米刻线数记为 $\rho$，照亮宽度记为 $W$。间距 $d=1/\rho$，总条数 $N=\rho W$。
+
+| 原题与英文线索 | 先写哪条公式 |
+|---|---|
+| [43-1　主极大](#e43-1)<br>rulings · maximum-intensity beams | $d=W/N$，正入射用 $d\sin\theta=m\lambda$。最高级取 $d/\lambda$ 的整数部分，再列左右两侧和零级。 |
+| [43-16　谱线分辨](#e43-16)<br>smallest wavelength interval | $\Delta\lambda_{\min}=\lambda/(3N)$。本题是第三级。问 higher orders 时，另查 $d/\lambda$ 能否达到 4。 |
+| [43-24　晶面间距](#e43-24)<br>Bragg angle · second order | $2d\sin\theta=m\lambda$。角从晶面量，二级取 $m=2$。左边的 2 来自入射、出射两段路。 |
+
+**44　偏振**　先读入射光的状态，再看每片透光轴的方向。
+
+| 原题与英文线索 | 先写哪条公式 |
+|---|---|
+| [44-4　自然光](#e44-4)<br>unpolarized light | $I_1=I_0/2$，$I_2=I_1\cos^2\theta$。题给 one-third，相对于最初的 $I_0$。 |
+| [44-8　线偏振光](#e44-8)<br>linearly polarized | $I_1=I_0\cos^2 58.8^\circ$，$I_2=I_1\cos^2 31.2^\circ$。第一片不减半，第二次用两轴夹角。 |
+| [44-10　反射偏振](#e44-10)<br>reflected light completely linearly polarized | $\tan\theta_B=n_2/n_1$。从水射向玻璃，玻璃折射率放分子，水放分母。 |
+
+</div>
+
+[开始第一题 →](#e39-30)　[回到选题表](#exercises)　[混合自测](#review)
 
 ## 39　光波 {#c39}
 
@@ -177,7 +237,7 @@ $$
 :::
 
 
-[返回选题表 ↑](#exercises)
+[返回选题表 ↑](#exercises)　[对照公式](#formulas)
 
 <Test :n="39" />
 
@@ -314,7 +374,7 @@ $$
 :::
 
 
-[返回选题表 ↑](#exercises)
+[返回选题表 ↑](#exercises)　[对照公式](#formulas)
 
 <Test :n="40" />
 
@@ -457,7 +517,7 @@ $$
 :::
 
 
-[返回选题表 ↑](#exercises)
+[返回选题表 ↑](#exercises)　[对照公式](#formulas)
 
 <Test :n="41" />
 
@@ -591,7 +651,7 @@ $$
 :::
 
 
-[返回选题表 ↑](#exercises)
+[返回选题表 ↑](#exercises)　[对照公式](#formulas)
 
 <Test :n="42" />
 
@@ -745,7 +805,7 @@ $$
 :::
 
 
-[返回选题表 ↑](#exercises)
+[返回选题表 ↑](#exercises)　[对照公式](#formulas)
 
 <Test :n="43" />
 
@@ -870,7 +930,7 @@ $$
 :::
 
 
-[返回选题表 ↑](#exercises)
+[返回选题表 ↑](#exercises)　[对照公式](#formulas)
 
 <Test :n="44" />
 
@@ -913,6 +973,29 @@ $$
 [回到开头 ↑](#start)
 
 <style scoped>
+.formula-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  background: var(--vp-c-brand-soft);
+  color: var(--vp-c-brand-1);
+  border-radius: 10px;
+  cursor: pointer;
+}
+.formula-toggle input { width: 17px; height: 17px; accent-color: var(--vp-c-brand-1); }
+.formula-map :deep(table) { display: table; table-layout: fixed; width: 100%; }
+.formula-map :deep(th:first-child) { width: 36%; }
+.formula-map :deep(td) { overflow-wrap: anywhere; vertical-align: top; line-height: 1.65; }
+.formula-controls:has(input:checked) ~ .formula-map :deep(td:last-child) { visibility: hidden; }
+@media (max-width: 640px) {
+  .formula-map :deep(table), .formula-map :deep(tbody), .formula-map :deep(tr), .formula-map :deep(td) { display: block; }
+  .formula-map :deep(thead) { display: none; }
+  .formula-map :deep(td:first-child) { border-bottom: none; padding-bottom: 4px; }
+  .formula-map :deep(td:last-child) { border-top: none; padding-top: 2px; }
+  .formula-map :deep(tr) { margin-bottom: 10px; border: none; }
+}
+
 .hrk-question {
   font-size: 1.03rem;
   line-height: 1.85;
