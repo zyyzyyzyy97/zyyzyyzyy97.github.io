@@ -6,9 +6,9 @@
 
 ### [普通物理二 · 光学](./physics/optics.md)
 
-从光进入玻璃开始，学会画光路、判断条纹明暗和计算透射光强。涵盖教材第 39–44 章，配有 6 个互动演示和 18 道自测题。
+从光进入玻璃开始，学会画光路、判断条纹明暗和计算透射光强。涵盖教材第 39–44 章，配有 6 个互动演示、18 道教材课后题详解和 18 道自测题。
 
-[90 分钟复习](./physics/optics.md#start)　 [光波与成像](./physics/optics.md#c39)　 [干涉与衍射](./physics/optics.md#c41)　 [光栅与偏振](./physics/optics.md#c43)　 [速查与重练](./physics/optics.md#review)
+[教材课后题](./physics/optics.md#exercises)　 [90 分钟复习](./physics/optics.md#start)　 [光波与成像](./physics/optics.md#c39)　 [干涉与衍射](./physics/optics.md#c41)　 [光栅与偏振](./physics/optics.md#c43)　 [速查与重练](./physics/optics.md#review)
 
 ### [浙江省大学生物理竞赛](./physics/competition.md)
 
